@@ -1,0 +1,50 @@
+/*
+ * An example of a custom stylesheet.
+ * This file should only contain overrides for the CSS variables
+ * defined in the base stylesheet.
+ */
+
+html.theme-canary {
+  --sticky-body-bg: #fff8d6;
+  --sticky-body-fg: #222;
+  --blockquote-border: #ccc;
+}
+
+html.theme-parchment {
+  --sticky-body-bg: #f5f0e6;
+  --sticky-body-fg: #3a332a;
+  --blockquote-border: #dcd0b9;
+}
+
+html.theme-graphite {
+  --sticky-body-bg: #3c3c3c;
+  --sticky-body-fg: #f0f0f0;
+  --blockquote-border: #666;
+}
+
+html.theme-piltover {
+  --sticky-body-bg: #645a2f;
+  --sticky-body-fg: #ffffff;
+  --sticky-body-font-family: "Beaufort for LOL", serif;
+  --sticky-headings-fg: #cfbb60;
+  --blockquote-border: #666;
+}
+
+body
+{
+  background-color: var(--sticky-body-bg);
+  color: var(--sticky-body-fg);
+}
+
+h1, h2, h3, h4
+{
+  color: var(--sticky-headings-fg)
+}
+
+/*
+ * You can also add non-theme related custom styles here.
+ */
+#content h1, #content h2 {
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}

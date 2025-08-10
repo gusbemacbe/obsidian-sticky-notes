@@ -1,0 +1,10 @@
+vault: ~/Documents/Obsidian Vault
+notes:
+  - Idiomas/Italiano/Vocabulário.md
+  - Pessoal/Compras necessárias.md
+  - Pessoal/Anotacções rápidas/Produtos.md
+  - Tarefas/Tarefas futuras.md
+css: ~/.config/obsidian-sticky/custom.css
+defaults:
+  theme: parchment
+  opacity: 0.95
